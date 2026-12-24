@@ -1,16 +1,20 @@
-## Hi there 👋
+# Morning, I'm Atlanta480
 
-<!--
-**Atlanta480/Atlanta480** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creative coder · learning Mandarin & Arabic
 
-Here are some ideas to get you started:
+> Hello there, I'm a security researcher. Writes Kotlin. Conversational Indonesian. Never far from skateboarding.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Never far from kernel hacking. Collecting hobbies faster than time.
+
+**What are you working on right now?**
+Learning Dart and Scala; Exploring type systems.
+
+**What do you do?**
+I'm a creative coder. Code. Coffee. Repeat. Based in Ottawa, ON.
+
+**What do you work with?**
+Python & SQL, PHP, Python & FastAPI, TypeScript & Next.js, JavaScript, TypeScript & Node.js.
+
+**What are you interested in?**
+Mostly APIs, self-hosting and distributed systems.
